@@ -75,8 +75,3 @@ gtkwave simulation/mux.vcd
 - Learned to write a Verilog testbench.
 - Simulated and inspected digital signals using GTKWave.
 
-## Future Improvements
-
-- Design a 2:1 multiplexer.
-- Implement a self-checking testbench.
-- Compare different Verilog coding styles.
